@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Room Joiner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="video-background">
+        <video autoplay loop muted playsinline id="bgVideo">
+            <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4">
+            <!-- Replace the above src with a real meeting/engagement video for production -->
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <div class="container">
+        <h1>Join a Room</h1>
+        <form id="joinForm">
+            <input type="text" id="roomInput" placeholder="Enter Room Name or leave blank for random" autocomplete="off">
+            <button type="submit">Join Room</button>
+        </form>
+        <div id="roomSection" style="display:none;">
+            <h2 id="roomTitle"></h2>
+            <form id="uploadForm">
+                <label for="codeUpload" class="upload-label">Upload your code</label>
+                <input type="file" id="codeUpload" accept=".js,.py,.java,.cpp,.txt,.ts,.json,.html,.css">
+                <button type="submit">Upload</button>
+            </form>
+            <pre id="codePreview"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

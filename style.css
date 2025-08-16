@@ -1,0 +1,136 @@
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: 'Segoe UI', Arial, sans-serif;
+	min-height: 100vh;
+	overflow: hidden;
+	background: #0f2027;
+	color: #fff;
+}
+
+
+.video-background {
+	position: fixed;
+	top: 0; left: 0; right: 0; bottom: 0;
+	width: 100vw;
+	height: 100vh;
+	overflow: hidden;
+	z-index: 0;
+}
+
+.video-background video {
+	min-width: 100vw;
+	min-height: 100vh;
+	width: auto;
+	height: auto;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	object-fit: cover;
+	filter: brightness(0.5) blur(1px) grayscale(0.1);
+	pointer-events: none;
+}
+
+.video-overlay {
+	position: absolute;
+	top: 0; left: 0; right: 0; bottom: 0;
+	background: rgba(15,32,39,0.45);
+	z-index: 1;
+}
+
+.container {
+	position: relative;
+	z-index: 2;
+	max-width: 400px;
+	margin: 8vh auto 0 auto;
+	background: rgba(20, 30, 48, 0.85);
+	border-radius: 18px;
+	box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+	padding: 2.5rem 2rem 2rem 2rem;
+	text-align: center;
+	backdrop-filter: blur(6px);
+}
+
+h1 {
+	font-size: 2.2rem;
+	margin-bottom: 1.2rem;
+	letter-spacing: 2px;
+	color: #26d0ce;
+	text-shadow: 0 0 8px #1a2980;
+}
+
+form {
+	margin-bottom: 1.5rem;
+}
+
+input[type="text"] {
+	width: 70%;
+	padding: 0.7rem;
+	border-radius: 8px;
+	border: none;
+	margin-right: 0.5rem;
+	font-size: 1rem;
+	background: #222c36;
+	color: #fff;
+	outline: none;
+	box-shadow: 0 2px 8px rgba(38, 208, 206, 0.1);
+	transition: box-shadow 0.2s;
+}
+
+input[type="text"]:focus {
+	box-shadow: 0 0 8px #26d0ce;
+}
+
+button {
+	padding: 0.7rem 1.3rem;
+	border-radius: 8px;
+	border: none;
+	background: linear-gradient(90deg, #26d0ce, #1a2980);
+	color: #fff;
+	font-size: 1rem;
+	cursor: pointer;
+	transition: background 0.2s, box-shadow 0.2s;
+	box-shadow: 0 2px 8px rgba(38, 208, 206, 0.15);
+}
+
+button:hover {
+	background: linear-gradient(90deg, #1a2980, #26d0ce);
+	box-shadow: 0 0 12px #26d0ce;
+}
+
+#roomSection {
+	margin-top: 2rem;
+	animation: fadeIn 0.7s;
+}
+
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(30px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+.upload-label {
+	display: block;
+	margin-bottom: 0.5rem;
+	color: #26d0ce;
+	font-weight: 600;
+}
+
+input[type="file"] {
+	margin-bottom: 1rem;
+	color: #fff;
+}
+
+#codePreview {
+	background: #181f2b;
+	color: #26d0ce;
+	padding: 1rem;
+	border-radius: 8px;
+	margin-top: 1rem;
+	text-align: left;
+	max-height: 250px;
+	overflow-y: auto;
+	font-size: 0.95rem;
+	box-shadow: 0 2px 8px rgba(38, 208, 206, 0.08);
+}
